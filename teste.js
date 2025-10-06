@@ -2,7 +2,7 @@ function responderMensagem() {
     const input = document.getElementById("user-message");
     const mensagem = input.value.trim();
     const chat = document.getElementById("chat-box");
-  
+   const teste
     if (mensagem === "") return;
   
     // Adiciona a mensagem do usuário
